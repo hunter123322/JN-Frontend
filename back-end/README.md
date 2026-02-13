@@ -52,3 +52,8 @@ This project is a backend API for a photo album service, built with Bun, TypeScr
 - File uploads use Bun's S3Client for MinIO.
 
 ## Replace placeholder values in `.env` before running.
+"# JN-Frontend" 
+"# JN-Frontend" 
+"# JN-Frontend" 
+"# JN-Frontend" 
+"# JN-Frontend" 

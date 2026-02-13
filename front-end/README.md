@@ -1,5 +1,13 @@
 # front-end
 
+## Application Overview
+
+This project is a web-based photo gallery and album management system built with Vue 3 and Vite. It provides both public and admin interfaces:
+
+- **Public users** can browse galleries, highlights, albums, and informational pages (About, Contact, Services, Privacy Policy, Terms and Conditions). Public and private albums are supported, with image assets organized in the public directory.
+- **Admin users** can log in to access a dashboard and manage albums, photos, bookings, and highlight collections.
+- The application uses Tailwind CSS for styling and organizes code into layouts, pages, scripts, and assets for maintainability.
+
 This template should help get you started developing with Vue 3 in Vite.
 
 ## Recommended IDE Setup
